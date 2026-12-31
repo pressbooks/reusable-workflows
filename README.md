@@ -56,7 +56,7 @@ jobs:
 
 * crowdin.yml
 
-This reusable workflow syncs translations with Crowdin. It supports three actions: `upload` (push source POT files), `download` (pull translations, compile MO files, and create a PR), and `seed` (one-time upload of both sources and existing translations to bootstrap a Crowdin project). Supports both open-source and private projects via a `project_type` input. Each repo uses its own Crowdin branch name for isolation.
+This reusable workflow syncs translations with Crowdin. It supports three actions: `upload` (push source POT files), `download` (pull translations, compile MO and JavaScript JSON files from the Crowdin PR branch, and create a PR), and `seed` (one-time upload of both sources and existing translations to bootstrap a Crowdin project). Supports both open-source and private projects via a `project_type` input. Each repo uses its own Crowdin branch name for isolation.
 
 ### Restrictions and behaviors for the source repository
 
